@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Marije Verstrepen — Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAV -->
+    <nav>
+      <a class="nav-logo" href="index.html">MV<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About me</a></li>
+        <li><a href="projects.html">Projects</a></li>
+      </ul>
+      <div class="hamburger" onclick="toggleNav()" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+
+    <div class="page">
+      <!-- HERO -->
+      <section class="hero">
+        <div class="hero-left fade-in">
+          <p class="hero-eyebrow">Applied Computer Science</p>
+          <h1>
+            Hello, I'm<br />
+            <span class="text-accent">Marije Verstrepen.</span>
+          </h1>
+          <p class="hero-desc">
+            Welcome to my portfolio. I'm a second-year student in Applied
+            Computer Science at Thomas More, passionate about building
+            technology that is clean, purposeful, and impactful. This space
+            showcases the projects I've built, the skills I've developed, and
+            where I'm headed.
+          </p>
+          <div class="hero-actions">
+            <a href="projects.html" class="btn btn-red">View my projects</a>
+            <a href="about.html" class="btn btn-outline">About me</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- QUICK STATS -->
+      <div class="stats">
+        <div class="stat fade-in">
+          <div class="stat-num">2+</div>
+          <div class="stat-label">Projects completed</div>
+        </div>
+        <div class="stat fade-in">
+          <div class="stat-num">2nd</div>
+          <div class="stat-label">Year student, APPAI</div>
+        </div>
+        <div class="stat fade-in">
+          <div class="stat-num">&infin;</div>
+          <div class="stat-label">Drive to keep learning</div>
+        </div>
+      </div>
+
+      <!-- INTRO -->
+      <section>
+        <div class="container">
+          <div class="section-label">Who I am</div>
+          <div class="intro-grid fade-in">
+            <div>
+              <h2>A future developer with a technical mindset</h2>
+              <p>
+                I'm studying Applied Computer Science with a focus on
+                Application Development at Thomas More in Geel. I'm mainly
+                interested in software, app, and web development, and that's
+                where I like to spend most of my time.
+              </p>
+              <p>
+                I enjoy building things that actually work and make sense —
+                whether it's a web app, a mobile app, or backend logic. Clean
+                code and practical solutions matter more to me than anything
+                else.
+              </p>
+            </div>
+            <div>
+              <ul class="highlight-list">
+                <li>Applied Computer Science — Thomas More</li>
+                <li>Application Development specialisation</li>
+                <li>Based in Geel, Belgium</li>
+                <li>
+                  Interested in web development, software development &amp; app
+                  development
+                </li>
+              </ul>
+              <div class="cta-wrap">
+                <a href="about.html" class="btn btn-outline"
+                  >Read more about me →</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      <span>© 2026 Marije Vertrepen</span>
+      <span>Applied Computer Science — Thomas More</span>
+    </footer>
+
+    <script>
+      function toggleNav() {
+        document.getElementById("navLinks").classList.toggle("open");
+      }
+      const observer = new IntersectionObserver(
+        (entries) =>
+          entries.forEach((e) => {
+            if (e.isIntersecting) e.target.classList.add("visible");
+          }),
+        { threshold: 0.12 },
+      );
+      document
+        .querySelectorAll(".fade-in")
+        .forEach((el) => observer.observe(el));
+    </script>
+  </body>
+</html>
